@@ -10,6 +10,7 @@
 		-  data is ingested without a predefined schema, enabling a **schema-on-read** model where structure is applied only when the data is accessed for analysis. so users are able to apply their own schemas without duplicating or reshaping the underlying data.
 	- inexpensive storage
 	- raw data can keep its schema without any transformations (*!! could make the data lake a data swamp*)
+		==🟠data swamp: poor data quality, duplicates, inconsistent schemas.==
 	- avoid lock in to a proprietary system by decoupling data storage from the engines that process the data
 	- *examples:* s3, aws lakeformation, google biglake, databricks deltalake, hadoop hdfs.
 
